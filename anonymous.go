@@ -38,7 +38,7 @@ func (s *anonymousServer) Next(response []byte) (challenge []byte, done bool, er
 	}
 
 	// No initial response, send an empty challenge
-	if response == nil {
+	if len(response) == 0 {
 		return []byte{}, false, nil
 	}
 

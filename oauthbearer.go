@@ -109,7 +109,7 @@ func (a *oauthBearerServer) Next(response []byte) (challenge []byte, done bool, 
 	}
 
 	// Generate empty challenge.
-	if response == nil {
+	if len(response) == 0 {
 		return []byte{}, false, nil
 	}
 

@@ -49,7 +49,7 @@ func (a *plainServer) Next(response []byte) (challenge []byte, done bool, err er
 	}
 
 	// No initial response, send an empty challenge
-	if response == nil {
+	if len(response) == 0 {
 		return []byte{}, false, nil
 	}
 
